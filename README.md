@@ -22,7 +22,7 @@ Designed an interactive Power BI dashboard to monitor patient waiting times, app
 
 ## 🛠️ Skills & Toolkit
 
-### 📊 Data Analysis & BI:  Python, SQL, MySQL, Pandas, NumPy, Excel, Power BI (DAX, Power Query), Microsoft Fabric (Lakehouses, Semantic Models), Matplotlib, Seaborn, Streamlit, Dash 
+📊 Data Analysis & BI:  Python, SQL, MySQL, Pandas, NumPy, Excel, Power BI (DAX, Power Query), Microsoft Fabric (Lakehouses, Semantic Models), Matplotlib, Seaborn, Streamlit, Dash.
 
 ## 🏆 Certifications & Verified Credentials
 
