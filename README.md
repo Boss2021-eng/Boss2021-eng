@@ -4,7 +4,7 @@
 
 Welcome to my corner of GitHub! Based in Lagos, Nigeria, I build AI-driven geospatial workflows, computer vision models, and interactive spatial analytics to understand environmental change, detect emerging risks, and map public-service equity.
 
-🌐 Explore my full portfolio, interactive visuals, and research: [Portfolio](boss2021-eng.github.io)
+🌐 Explore my full portfolio, interactive visuals, and research: [Portfolio](https://boss2021-eng.github.io/Damilola_Olatayo_Website/)
 
 ## 🚀 Featured Repositories & Live Projects
 
